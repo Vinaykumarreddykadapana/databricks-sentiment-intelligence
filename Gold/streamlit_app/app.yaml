@@ -1,0 +1,13 @@
+command:
+  - streamlit
+  - run
+  - app.py
+  - --server.address=0.0.0.0
+  - --server.port=8000
+
+env:
+  - name: FASTAPI_URL
+    value: "https://sentiment-api-7474656192396913.aws.databricksapps.com"
+
+  - name: STREAMLIT_GATHER_USAGE_STATS
+    value: "false"
