@@ -96,7 +96,7 @@ The data pipeline uses Medallion Architecture principles to separate raw data, c
 
 ### Sentiment Analytics
 
-![Sentiment Analytics](Dashboard1.png)
+![Sentiment Analytics](Dashboaard1.png)
 ![Sentiment Analytics](Dashboard2.png)
 
 
