@@ -98,13 +98,7 @@ The data pipeline uses Medallion Architecture principles to separate raw data, c
 
 ![Sentiment Analytics](Dashboard1.png)
 ![Sentiment Analytics](Dashboard2.png)
-### MLflow Experiments
 
-![MLflow Experiments](images/mlflow_experiments.png)
-
-### Model Serving
-
-![Model Serving](images/model_serving.png)
 
 ## 🔄 Machine Learning Workflow
 
