@@ -84,20 +84,20 @@ The data pipeline uses Medallion Architecture principles to separate raw data, c
 
 ### Home Page
 
-![Home Page](images/home.png)
+![Home Page](Home.png)
 
 ### Real-Time Prediction
 
-![Real-Time Prediction](images/real_time_prediction.png)
+![Real-Time Prediction](Positive.png)
+![Real-Time Prediction](negative.png)
+![Real-Time Prediction](neutral.png)
 
-### Batch Prediction
 
-![Batch Prediction](images/batch_prediction.png)
 
 ### Sentiment Analytics
 
-![Sentiment Analytics](images/sentiment_analytics.png)
-
+![Sentiment Analytics](Dashboard1.png)
+![Sentiment Analytics](Dashboard2.png)
 ### MLflow Experiments
 
 ![MLflow Experiments](images/mlflow_experiments.png)
